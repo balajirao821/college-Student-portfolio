@@ -1,0 +1,147 @@
+.hero{
+    background-color: #f1f1f1;
+    width: 400px;
+    height: 500px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 15px;
+    border-style: ridge;
+    
+    
+    padding-top: 50px;
+
+}
+body{
+    background-color: rgb(177, 174, 174);
+    background-size: cover;
+}
+.hero h1{
+    color: rgb(35, 35, 179);
+    text-align: center;
+
+}
+.hero p{
+    text-align: center;
+}
+
+.mail{
+    text-align: start;
+    margin-left: 50px;
+
+}
+button{
+    display:block;
+    margin-left: 80px;
+ height: 30px;
+    width: 150px;
+    border-radius: 10px;
+    margin-top: 10px;
+    background-color: rgb(33, 33, 124);
+    color: white;
+    border: none;
+   
+   
+
+}
+.mail input{
+    height: 30px;
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding-left: 10px;
+    
+}
+.mail label{
+    font-weight: bold;
+}
+.acc{
+    margin-left: 50px;
+}
+.mail p{
+    margin-top: 0%;
+    margin-left: 120px;
+}
+
+
+@media (max-width: 900px){
+  .hero{
+    width: 380px;
+    height: auto;
+    margin-top: 80px;
+    padding-bottom: 30px;
+  }
+
+  .mail{
+    margin-left: 40px;
+  }
+
+  .mail input{
+    width: 280px;
+  }
+
+  button{
+    margin-left: 70px;
+  }
+}
+
+@media (max-width: 700px){
+  .hero{
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    margin-top: 60px;
+    padding: 40px 20px;
+  }
+
+  .mail{
+    margin-left: 0;
+    text-align: left;
+  }
+
+  .mail input{
+    width: 100%;
+  }
+
+  button{
+    width: 100%;
+    max-width: 200px;
+    margin: 15px auto;
+  }
+
+  .mail p{
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .acc{
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
+@media (max-width: 390px){
+  body{
+    padding: 0 10px;
+    overflow-x: hidden;
+  }
+
+  .hero{
+    max-width: 320px;
+    padding: 30px 15px;
+  }
+
+  .hero h1{
+    font-size: 22px;
+  }
+
+  .hero p{
+    font-size: 14px;
+  }
+
+  button{
+    height: 28px;
+  }
+}
+button a{
+  text-decoration: none;
+}

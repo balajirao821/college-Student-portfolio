@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="forgot.css" class="css">
+</head>
+<body>
+    <a href="home.html"><button class="back">BACK</button></a>
+    <form>
+    <h1>Forgot Password</h1>
+    <p>Enter your email address and we'll send you a link to reset your password.</p>
+    <form action="/forgot-password" method="post">
+        <label for="email">Email:</label><br><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" size="50" required><br><br>
+        <button type="submit">Send OTP</button><br>
+        <label> Enter OTP</label><br>
+        <input type="text" name="otp" placeholder="Enter OTP" required><br><br>
+        <label> New Password</label><br>
+        <input type="password" name="new_password" placeholder="Enter new password" required><br><br>
+               <label> Confirm New Password</label><br>
+        <input type="password" name="confirm_new_password" placeholder="Confirm new password" required><br><br>
+        <button type="submit" onclick="alert('Password reset successfully!')"><a href="home.html">Reset Password</a></button>
+        
+    </form>
+</body>
+</html>

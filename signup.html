@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+   
+    <form action="/signup" method="post"><a href="home.html"><button class="back">BACK</button></a>
+        <h1>Create an Account</h1><hr>
+       <label>Full Name</label><br>
+       <input type="text" placeholder="Enter your full name"  size="40" required><br><br>
+       <label>Email</label><br> 
+       <input type="email" placeholder="Enter your email" size="40" required><br><br>
+       <label>Register number</label><br>
+       <input type="tel" placeholder="Enter your register number" size="40" required><br><br>
+       <label>Year & Branch</label><br>
+       <select required>
+        <option value="" disabled selected>Select your option</option>
+        <option value="1cse">1 </option>
+        <option value="2cse">2 </option>
+        <option value="3cse">3</option>
+        <option value="4cse">4</option></select>
+        <select required>
+            <option value="" disabled selected>Select your option</option>
+            <option value="cse">B.E (CSE)</option>
+            <option value="ece">B.E (ECE)</option>
+            <option value="mech">B.E (MECH)</option>
+            <option value="ai&ds">B.TECH (AI&DS)</option>
+             <option value="it">B.TECH (IT)</option>
+             <option value="eee">B.E (EEE)</option></select><br><br>
+             <label>DOB</label><br>
+             <input type="date" required><br><br>
+             <label>Ph.No</label><br>
+             <input type="tel" placeholder="Enter your phone number" size="40" required><br><br>
+             <label>New password</label><br>
+                <input type="password" placeholder="Create a password" size="40" required><br><br>
+            <label>Confirm password</label><br>
+                <input type="password" placeholder="Confirm your password" size="40" required><br><br>
+            <button onclick="window.location.href='profile.html'">Sign up</button></form>
+            
+            
+
+
+</body>
+</html>

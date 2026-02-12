@@ -1,0 +1,209 @@
+header{
+      background-color: #F1F1F1;
+    height: 80px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    text-align: center;
+    color: rgb(25, 25, 115);
+    font-size: larger;
+    padding-top: 10px;
+  
+    
+    margin-bottom: auto;
+}
+.main{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+ margin-top: 45px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    width: 200px;
+    height: 450px;
+    background-color: #F1F1F1;
+    border-radius: 10px;
+    margin-left: 70px;
+}
+.one{
+    background-color: #F1F1F1;
+    border-radius: 20px;
+    width: 600px;
+    height: 400px;
+    gap: 80px;
+    margin-top: 100px;
+    margin-left: 50px;
+   
+}
+button{
+    width: 130px;
+    margin-left: 30px;
+   border-radius: 5px;
+   border-color:#c7c3c3;
+   height: 25px;
+    background-color: whitesmoke;}
+
+   
+.main i{
+    font-size: xx-large;
+    text-align: center;
+    padding-top: 15px
+    ;}
+    .one h3{
+        text-align: center;
+        margin-top: -50px;
+        background-color: #F1F1F1;
+        border-radius: 20px;
+        width: 200px;
+        height: 25px;
+        padding-top: 5px;
+        margin-left: 200px;
+    }
+    button a{
+      text-decoration: none;
+    }
+    button.back{
+  background-color: rgb(48, 48, 158);
+  color: white;
+  width: 75px;
+  height: 25px;
+}
+.one img{
+    width: 180px;
+    height: 170px;
+    margin-left: 400px;
+    margin-top: 30px;
+}
+.one p{
+    margin-left: 450px;
+    margin-top: 10px;
+    font-size: larger;
+}
+.one h4{
+    margin-left: 10px;
+    margin-top: -50px;
+    font-size: larger;
+
+}
+
+@media (max-width: 900px){
+  .main{
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .hero{
+    margin: 20px auto;
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    gap: 30px;
+  }
+
+  button{
+    width: 160px;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .one{
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  .one h3{
+    margin: 0 auto;
+    width: fit-content;
+  }
+
+  .one img{
+    margin: 20px auto 10px;
+    display: block;
+  }
+
+  .one p{
+    margin: 0;
+    text-align: center;
+  }
+
+  .one h4{
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 700px){
+  header{
+    height: auto;
+    padding: 15px 10px;
+    font-size: medium;
+  }
+
+  .hero{
+    max-width: 320px;
+    gap: 25px;
+  }
+
+  button{
+    width: 100%;
+    max-width: 220px;
+    height: 28px;
+  }
+
+  .one{
+    max-width: 360px;
+    padding: 15px;
+  }
+
+  .one img{
+    width: 150px;
+    height: auto;
+  }
+
+  .one h3{
+    font-size: 18px;
+  }
+
+  .one p{
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 390px){
+  body{
+    padding: 0 10px;
+    overflow-x: hidden;
+  }
+
+  header h1{
+    font-size: 18px;
+  }
+
+  .hero{
+    max-width: 300px;
+  }
+
+  .one{
+    max-width: 300px;
+  }
+
+  .one img{
+    width: 130px;
+  }
+
+  .one h3{
+    font-size: 16px;
+  }
+
+  .one h4{
+    font-size: 14px;
+  }
+}
+
+

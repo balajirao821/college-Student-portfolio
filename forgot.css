@@ -1,0 +1,119 @@
+form{
+    border: 2px solid black;
+    width: 400px;
+    height: 600px;
+    margin-left: 350px;
+    margin-top: 100px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    
+}
+body{
+    background-color: rgb(177, 174, 174);
+}
+label{
+    font-weight: bold;
+}
+form h1{
+    
+    color: rgb(33, 33, 124);
+}
+button{
+    display:block;
+    margin-left: 150px;
+    margin-top: 20px;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: rgb(33, 33, 124);
+    color: white;
+    border: none;
+}
+input{
+    width: 350px;
+    height: 30px;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding-left: 10px;
+}
+@media (max-width: 900px){
+  form{
+    width: 380px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 80px;
+  }
+
+  input{
+    width: 330px;
+  }
+
+  button{
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 700px){
+  form{
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    margin: 60px auto;
+    padding: 20px;
+  }
+
+  input{
+    width: 100%;
+  }
+
+  button{
+    width: 140px;
+    margin: 20px auto;
+  }
+
+  form p{
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 390px){
+  body{
+    padding: 0 10px;
+    overflow-x: hidden;
+  }
+
+  form{
+    max-width: 320px;
+    margin-top: 40px;
+    padding: 15px;
+  }
+
+  form h1{
+    font-size: 22px;
+  }
+
+  label{
+    font-size: 14px;
+  }
+
+  input{
+    height: 28px;
+  }
+
+  button{
+    height: 28px;
+    width: 130px;
+  }
+}
+button.back{
+  background-color: rgb(48, 48, 158);
+  color: white;
+  width: 75px;
+  height: 25px;
+}
+button a{
+  text-decoration: none;
+}
